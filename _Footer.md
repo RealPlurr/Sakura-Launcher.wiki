@@ -1,0 +1,1 @@
+Visit our web: https://realplurr.github.io/Sakura-Launcher/
